@@ -1,0 +1,5 @@
+# agentmemory runtime state
+data/
+
+# temp files (CLAUDE.md 원칙)
+../temp/
